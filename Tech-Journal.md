@@ -1,6 +1,6 @@
 # Welcome to my SEC335 Tech Journal
 ---
-09/16/2020
+`09/16/2020`
 ---
 ### **nmap & fping commands**
 ##### fping
@@ -15,7 +15,7 @@
 `nmap -O` OS detection - This enables OS detection
 
 ---
-09/23/2020
+`09/23/2020`
 ---
 ### **NSE (NMAP Scripting Engine)**
 ##### This is an NMAP tool which has a ton of different network/host scanning and vulnerability scripts. Documentation is linked below
