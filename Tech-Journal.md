@@ -13,10 +13,11 @@
 `nmap -sV` service v.x - This option will probe open ports to determine the service and its version \
 `nmap -p` specify port - This allows you to specify ports/port ranges. \
 `nmap -O` OS detection - This enables OS detection
+
 ---
 09/23/2020
 ---
-### *NSE (NMAP Scripting Engine)*
+### **NSE (NMAP Scripting Engine)**
 ##### This is an NMAP tool which has a ton of different network/host scanning and vulnerability scripts. Documentation is linked below
 ##### [NSE Documentation](https://nmap.org/book/nse-usage.html)
 
@@ -27,5 +28,7 @@
 `nmap --script vuln -T5 192.168.222.129` This is a scan specifically looking for known vulnerabilities in services \
 `nmap --script -sC -T5 192.168.222.129` This is a general scan \
 `nmap --script fuzzer -T5 192.168.222.129` This scan tries to confuse services by sending unusual responses and requests
+
+---
 
 
