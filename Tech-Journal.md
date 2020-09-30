@@ -6,6 +6,7 @@
 ##### fping
 `fping -g 192.168.7.0/24` Scans a network and determines if a host is alive or not. \
 ##### Some useful nmap commands below:
+`nmap -sO` Good scan
 `nmap -sS` Simple Scan - This is the default scan for nmap, it only sends SYN packets so it is pretty quick and stealthy. \
 `nmap -sT` TCP connect - This is similar to a default TCP SYN scan but rather than only sending a SYN flag to each port, it completes 3 way handshake. \
 `nmap -sF` FIN scan    - This scan sends packets to each port using only the FIN flag, assuming if it gets a response then the port is closed. \
