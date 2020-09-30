@@ -33,6 +33,16 @@
 ### **Nessus Vulnerability Assessment Tool**
 ##### This tool is super neat and so far, seems quite intuitive. The searching and filtering is not difficult to figure out, and the UI makes it obvious where to go to check out more information on a vulnerability (click it).
 ##### The only slight issue I ran into which I will leave a note about is - when creating a scan and attaching my custom policy, the browser would not allow me to continue. I would have to go into the cache settings and clear it before refreshing the page to fix it.
+
 ---
+`09/30/2020`
+---
+### **Metasploit**
+##### Here is the documentation https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/
+##### Here are the first few commands to start it on a Kali Box
+`sudo service postgresql start` \
+`ss -ant` *This verifies that it is listening on port 5432* \
+`sudo msfdb init` *Initiates the creation of necessary directories/databases/configurations* \
+`msfconsole` *Start Metasploit Console*
 
 
