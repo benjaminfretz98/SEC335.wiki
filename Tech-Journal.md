@@ -4,7 +4,7 @@
 ---
 ### **nmap & fping commands**
 ##### fping
-`fping -g 192.168.7.0/24` Scans a network and determines if a host is alive or not. \
+`fping -g 192.168.7.0/24` Scans a network and determines if a host is alive or not.
 ##### Some useful nmap commands below:
 `nmap -sO` Good scan
 `nmap -sS` Simple Scan - This is the default scan for nmap, it only sends SYN packets so it is pretty quick and stealthy. \
@@ -44,5 +44,18 @@
 `ss -ant` *This verifies that it is listening on port 5432* \
 `sudo msfdb init` *Initiates the creation of necessary directories/databases/configurations* \
 `msfconsole` *Start Metasploit Console*
+##### https://www.sans.org/security-resources/sec560/misc_tools_sheet_v1.pdf
+##### Below are useful WORKSPACE commands 
+`workspace -a <name>` *Create a workspace* \
+`workspace <name>` *Switch to workspace* \
+`workspace` *Shows current workspace* 
+##### This is an db_nmap scan
+`db_nmap <ip-address>`
+##### This shows information which has been acquired within the workspace
+`hosts` *shows the host scanned* \
+`services` *shows all services discovered* \
+`creds` *shows any credentials discovered*
+
+
 
 
