@@ -1,5 +1,36 @@
 # Welcome to my SEC335 Tech Journal
 ---
+### What is the definition of a Penetration Test?
+##### `A Penetration Test can be defined as a legal and authorized attempt to locate and successfully exploit computer systems for the purpose of making those systems more secure`
+##### `Phases: Recon -> Scanning -> Exploit -> Maintain Access/Make Report`
+---
+### Black-Box:
+##### `Testers have no inside knowledge of the target system(s) - The goal is to simulate an external hacking or cyber warfare attack.`
+##### `Simulates a realistic scenario but can take a lot of time / cost a lot of money. If budget is low, important things could be overlooked` 
+### White-Box:
+##### `Testers have inside knowledge of the target systems - Often work in conjunction with system admins to conduct tests.`
+##### `This is more efficient as where to test is established between both parties beforehand, although it may not be a very realistic test scenario if the target knows ahead of time and has time to prepare`
+---
+### Vulnerability Assessment:
+##### `This is the stage when potential vulnerabilities are identified and possibly fixed before anything is tested against it.`
+### Penetration Test:
+##### `This is the stage when potential vulnerabilities are exploited against to identify and fix proven vulnerabilities.`
+---
+### Rules of Engagement
+##### `This would generally consist of an agreement between the tester(s) and those with permission to approve the test against a target`
+---
+### Cyber Attack Method
+##### `Step 1: Reconnaissance - Find your target(s). Automated network scans(usually NMAP scans), hosts, services, etc. Website research/scraping for possible passwords/social engineering opportunities. ` 
+`Goals of Recon: Network Info (IPs/IP Ranges/Domain), Systems (Hostnames/IPs), Applications (Services/Apps), Security Tools (Firewalls/Endpoint Protection/Intrusion Prevention Systems), People (Admins/Engineers/Devs/Others?), Partners (Vendors/Hosting Providers)`
+##### `Step 2: Probe/Scan - find the vulnerabilit(y/ies)` Try to find improper settings, missing patches, easily crack-able / reused credentials. **Nessus**'
+##### `Step 3: Exploit - Take advantage of vulnerability to complete an attack` 
+---
+### Active VS Passive Recon
+##### Active Recon is when one directly interacts with / makes a connection to the target while Passive Recon is when one uses the internet to research the available information about the target. Examples of passive recon would be looking up Name with the Internet Corp of Assigned Names and Numbers (ICANN) revealing contact names, addresses, nameservers, etc, Cross referencing IP address with the Internet Assigned Numbers Authority who is globally responsible for the coordination of IP addresses. AfriNIC(Africa), APNIC(Asia/Pacific), ARIN(North America), LACNIC(Latin America/Caribbean), RIPE(Europe/Middle East/Central Asia. 
+##### This could also include "Google Hacking (WHEN YOU DONT CLICK THE URL)" where you can find info on people who work at the company / files / server details. Examples is googling `site:champlain.edu filetype:pdf` over `champlain pdf`
+##### Passive Recon Tool Example: Netcraft - this website provides technical reports/breakdowns of other websites you enter so you don't make direct contact
+ 
+---
 `09/16/2020`
 ---
 ### **nmap & fping commands**
