@@ -47,6 +47,8 @@
 `nmap -O` OS detection - This enables OS detection
 ##### Cheat Sheet Below
 ![](https://github.com/benjaminfretz98/SEC335/blob/master/nmapp.JPG)
+##### Man Page
+![](https://github.com/benjaminfretz98/SEC335/blob/master/nmapman.JPG)
 
 ---
 `09/23/2020`
