@@ -55,6 +55,14 @@
 `hosts` *shows the host scanned* \
 `services` *shows all services discovered* \
 `creds` *shows any credentials discovered*
+### **Cewl**
+##### Grabs all words and email addresses from the website
+`cewl -e -v <url> -w <writeout-file>`
+### **rsmangler**
+##### Using a wordlist created already with cewl, mangle it using this general command
+`rsmangler --file <list> --output <mangledlist> --min 9 --max 12` 
+
+
 
 
 
