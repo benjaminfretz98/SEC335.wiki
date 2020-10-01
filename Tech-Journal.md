@@ -45,6 +45,8 @@
 `nmap -sV` service v.x - This option will probe open ports to determine the service and its version \
 `nmap -p` specify port - This allows you to specify ports/port ranges. \
 `nmap -O` OS detection - This enables OS detection
+##### Cheat Sheet Below
+![](https://github.com/benjaminfretz98/SEC335/blob/master/nmapp.JPG)
 
 ---
 `09/23/2020`
