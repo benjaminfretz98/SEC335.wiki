@@ -90,8 +90,9 @@
 `search <service/version>` \ search for an exploit for whatever service \
 `use <path/to/exploit>` to assign the exploit using its path \
 `info` shows you the information about the exploit \
-`show options` shows you the optional and non-optional but necessary configurations (eg. RHOSTS) \
-`set <option> <value>` \
+`show options` shows you the optional and non-optional but necessary configurations \
+`set <option> <value>` to set an option (eg. RHOSTS 192.168.10.47) \
+`unset <option> <value>` to unset an option \
 `exploit` or `run`
 ##### This shows information which has been acquired within the workspace
 `hosts` *shows the host scanned* \
