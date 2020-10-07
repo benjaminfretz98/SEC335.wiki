@@ -86,6 +86,13 @@
 `workspace` *Shows current workspace* 
 ##### This is an db_nmap scan
 `db_nmap <ip-address>`
+##### To begin searching and using exploits
+`search <service/version>` \ search for an exploit for whatever service \
+`use <path/to/exploit>` to assign the exploit using its path \
+`info` shows you the information about the exploit \
+`show options` shows you the optional and non-optional but necessary configurations (eg. RHOSTS) \
+`set <option> <value>` \
+`exploit` or `run`
 ##### This shows information which has been acquired within the workspace
 `hosts` *shows the host scanned* \
 `services` *shows all services discovered* \
