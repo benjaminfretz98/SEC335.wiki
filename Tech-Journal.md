@@ -116,9 +116,15 @@
 * locations
 * animals
 
+---
+`10/28/2020`
+---
+### **John the Ripper**
+##### This was pretty neat! Not too tricky either. You need to have both the /etc/passwd and /etc/shadow to create the crackable hash file.
+##### /etc/passwd was easier to get than /etc/shadow. There are some heavy permissions on /etc/shadow, so to scp that one I had to enable SSH on my Kali box then push the /etc/shadow file from the target box to kali instead of just trying to pull it from kali (like I did with /etc/passwd).
+##### Once both files are acquired, all you need to do is create the file using 'unshadow /etc/passwd /etc/shadow > crackable_file.txt`
+##### Badabing Badaboom - Now just run `john crackable_file.txt` and itll crack away!
+##### Once it hits stage 3, might as well quit it'll go on forever trying things (unless this was a legit thing you want to hack then sure let it try forever)
+##### To view the cracked passwords type `john crackable_file.txt --show`
 
-
-
-
-
-
+##### https://www.openwall.com/john/doc/EXAMPLES.shtml
