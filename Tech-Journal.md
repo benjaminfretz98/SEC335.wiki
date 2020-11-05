@@ -29,7 +29,121 @@
 ##### Active Recon is when one directly interacts with / makes a connection to the target while Passive Recon is when one uses the internet to research the available information about the target. Examples of passive recon would be looking up Name with the Internet Corp of Assigned Names and Numbers (ICANN) revealing contact names, addresses, nameservers, etc, Cross referencing IP address with the Internet Assigned Numbers Authority who is globally responsible for the coordination of IP addresses. AfriNIC(Africa), APNIC(Asia/Pacific), ARIN(North America), LACNIC(Latin America/Caribbean), RIPE(Europe/Middle East/Central Asia. 
 ##### This could also include "Google Hacking (WHEN YOU DONT CLICK THE URL)" where you can find info on people who work at the company / files / server details. Examples is googling `site:champlain.edu filetype:pdf` over `champlain pdf`
 ##### Passive Recon Tool Example: Netcraft - this website provides technical reports/breakdowns of other websites you enter so you don't make direct contact
- 
+---
+### `Quiz 2`
+---
+### `Goals of Vulnerability Assessment`
+---
+* O.S. vulnerabilities
+* service vulnerabilities
+* improper configurations
+* misconfigured authentication
+* poor endpoint protection
+* poor network security
+* poor physical security
+* poor user awareness
+---
+### `Types of Vulnerability Assessment`
+---
+* Traditional Vulnerability scan - tools that scan systems looking for OS, network, and service vulnerabilities (NMAP scripts
+* Web App Vulnerability scan - due to the customization and complexity of many web apps, different testing tools and methods are used
+* Physical security assessment: walk-throughs and other methods (that video on the power station)
+* Social Engineering assessment: Methods to test policies, procedures, and awareness in actuality to see if there are possible human-error user action vulnerabilities
+---
+### `Nessus Overview`
+---
+##### Nessus is a Vulnerability Assessment tool. It was open source, now it is not. It's a lot faster than it was ~20 years ago.
+##### Two main components:
+* nessusd, the Nessus daemon that does the scanning
+* nessus, the client, which controls scans and presents the vulnerability results to the user OR
+* Nessus (4 and greater) which acts as the nessus client and utilizes the webserver gui. We used this.
+##### Nessus works by doing a port scan, trys all the open ports it can find with various known exploits, it uses its own scripting language NASL (Nessus Attack Scripting Language)
+##### Nessus Feeds are newly generated vulnerability checks (new PLUGINS) which users are allowed to use. You need to pay to get more capabilities (duh)
+---
+### `Remote Scan vs. Credentialed Scan`
+---
+##### Remote Scan is like a "black-box" test where the tester has no credentials access to the servers. They are unable to login and try to exploit vulnerabilities locally on the box so they need to try to look for vulnerabilities that can be executed remotely
+##### Credentialed Scan or priveleged scan is when the scanner is provided admin or user credentials in some form (ssh, ad, etc.). The scanner logs into the system and performs local security checks, generally to ensure the company policies and configurations are aligning with compliance and other internal security policies
+---
+### `VA challenges on larger enterprises`
+---
+##### Challenges that can arise are:
+* large number of hosts equating to large final report(s)
+* filtering for RELAVENT vulnerabilities, sometimes a lot of unnecessary things are provided too
+* Filtering for RELAVENT hosts
+* Knowing who is actually responsible for hosts found with vulnerabilities
+---
+### `Password-Guessing Goals`
+---
+##### Try to acquire a few (even just 1) username and password with MINIMAL EFFORT (maybe nmap --script vuln)
+##### Look for default usernames and passwords that have not been changed that were uncovered during scanning (similar to above except default ones)
+---
+### `Guessing techniques`
+---
+* Generate list of possible usernames
+* generate list of possible passwords
+* generate list of services to test against
+---
+### `Guessing tools`
+---
+##### Username lists can come from Recon and Scanning info including LDAP and other directories, website info, email addresses, wordlists
+##### Password lists can come from downloadable dictionary files, using tool like CEWL to crawl a website and gather words/usernames/ other interesting terms which may act as the root word of a password
+---
+### `Wordlist mangling`
+---
+##### This process takes wordlists that you generate or download and "mangles" them. What this means is the words in the list have a bunch of different variations generated based off each word and a mix of words in the list to create many more possible password variations.
+* leet speak
+* add numbers
+* add years
+* mix case
+* special characters
+* combine words
+##### In KALI, RSMangler is the tool we used to do this
+---
+### `Optimal services for password guessing`
+---
+##### RDP and SSH are great services to access for password guessing BUT they are generally:
+* heavily monitered
+* disconnects/timeouts (takes longer)
+* automatic locking after failed number of attempts (even longer)
+##### Other services are:
+* FTP
+* SMTP
+* Simple web authentication (http?)
+* SMB
+* LDAP
+---
+### `Password Guessing tools`
+---
+* ncrack
+* medusa
+* hydra
+---
+### `Metasploit Overview`
+---
+##### Metasploit is a tool for developing and executing exploit code against a remote target machine. This is widely used to demonstrate the exploit capabilities once vulnerabilities have been announced on a system. It is widely used in the cybersecurity industry among security consultants/auditors, network/security engineers to test IDS/IPS systems, malicious folks, and MORE!
+---
+### `Metasploit Modularity`
+---
+##### There are a few basic steps for exploiting a system using the metasploit framework:
+* chosing and configuring an exploit (eg. exploit/multi/handler) then setting options such as LHOST and LPORT and PAYLOAD
+* chosing and configuring a payload (eg. set PAYLOAD windows/x64/meterpreter_reverse_tcp) and make sure LHOST and LPORT are pointing towards attacker
+* encoding technique if you please
+* msfvenom allows you to generate payloads
+* searchsploit helps you search for vulnerabilities
+* search also helps you search for vulnerabilities
+---
+### `Different module types in metasploit include:`
+---
+* auxilary, modules that help the attacker in various attacks like port scanning, version detection, and traffic analysis
+* exploit, this code is what takes advantage of a vulnerability
+* payload, this is the thing that is done after a vulnerability has been exploited against
+* post, this can be various programs that can be run after a successful exploitation and remote connection is gained such as keylogger or downloading files
+* encoder, this module performs encoding/encrypting
+
+
+
+
 ---
 `09/16/2020`
 ---
